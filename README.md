@@ -157,8 +157,6 @@ The following screenshots demonstrate the development environment, successful fi
 
 The firmware was developed using **STM32CubeIDE** with a modular project structure separating application logic, drivers, and STM32 HAL components.
 
-> Replace with your screenshot.
-
 ![STM32CubeIDE Project](images/firmware/stm32cubeide_project.png)
 
 ---
@@ -166,8 +164,6 @@ The firmware was developed using **STM32CubeIDE** with a modular project structu
 ## Successful Build
 
 The project compiles successfully without build errors and is configured for the **STM32F103C8T6** microcontroller.
-
-> Replace with your build output screenshot.
 
 ![Build Output](images/build/build_success.png)
 
